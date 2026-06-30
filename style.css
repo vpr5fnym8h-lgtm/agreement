@@ -459,6 +459,82 @@ section:hover{
 
         transform:scale(1);
 
-    }
+    }/* ===========================
+MOBILE OPTIMIZATION
+=========================== */
+
+@media (max-width: 768px){
+
+body{
+
+padding:20px;
+
+}
+
+.paper{
+
+width:100%;
+
+padding:25px;
+
+border-width:5px;
+
+}
+
+h1{
+
+font-size:34px;
+
+}
+
+h2{
+
+font-size:24px;
+
+}
+
+h3{
+
+font-size:20px;
+
+}
+
+p{
+
+font-size:15px;
+
+line-height:1.8;
+
+}
+
+li{
+
+font-size:15px;
+
+}
+
+.decision{
+
+font-size:30px;
+
+}
+
+.signature input{
+
+font-size:15px;
+
+padding:12px;
+
+}
+
+button{
+
+font-size:17px;
+
+padding:16px;
+
+}
+
+}
 
 }
