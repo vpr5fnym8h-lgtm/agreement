@@ -1,0 +1,464 @@
+/* ===========================
+   GOOGLE FONTS
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    background:#081322;
+
+    font-family:'Poppins',sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:60px;
+
+}
+
+/* ===========================
+   PAPER
+=========================== */
+
+.paper{
+
+    width:850px;
+
+    background:#f8f2e7;
+
+    border:8px solid #c9a44d;
+
+    border-radius:20px;
+
+    padding:60px;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.45);
+
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1{
+
+    text-align:center;
+
+    font-size:52px;
+
+    color:#8c6b1f;
+
+    font-family:'Cormorant Garamond',serif;
+
+    letter-spacing:3px;
+
+}
+
+.symbol{
+
+    text-align:center;
+
+    font-size:40px;
+
+    color:#b98d2b;
+
+    margin-bottom:15px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    margin-top:10px;
+
+    color:#777;
+
+}
+
+h2{
+
+    text-align:center;
+
+    margin:25px 0;
+
+    color:#12233d;
+
+}
+
+h3{
+
+    margin-top:35px;
+
+    color:#9d7425;
+
+}
+
+h4{
+
+    margin:10px 0;
+
+    color:#10233c;
+
+}
+
+/* ===========================
+   TEXT
+=========================== */
+
+p{
+
+    line-height:1.9;
+
+    margin:15px 0;
+
+    color:#444;
+
+}
+
+ul{
+
+    margin-left:25px;
+
+    margin-top:15px;
+
+}
+
+li{
+
+    margin:10px 0;
+
+}
+
+/* ===========================
+   LINES
+=========================== */
+
+hr{
+
+    margin:40px 0;
+
+    border:none;
+
+    height:2px;
+
+    background:#d5bc79;
+
+}
+
+/* ===========================
+   DECISION
+=========================== */
+
+.decision{
+
+    font-size:44px;
+
+    color:#b3811d;
+
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+.signature{
+
+    margin-top:30px;
+
+}
+
+.signature label{
+
+    display:block;
+
+    margin-top:20px;
+
+    font-weight:600;
+
+}
+
+.signature input[type=text],
+.signature input[type=date]{
+
+    width:100%;
+
+    padding:14px;
+
+    border:2px solid #d3b46a;
+
+    border-radius:10px;
+
+    margin-top:8px;
+
+    font-size:16px;
+
+    background:white;
+
+}
+
+.signature input:focus{
+
+    outline:none;
+
+    border-color:#a67917;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    width:100%;
+
+    padding:18px;
+
+    background:#b88928;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    background:#94670f;
+
+}/* ===========================
+   PAGE ANIMATION
+=========================== */
+
+.paper{
+
+    animation: paperEntry 1.4s ease;
+}
+
+@keyframes paperEntry{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(80px)
+        scale(.96);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+
+    }
+
+}
+
+/* ===========================
+   GOLDEN GLOW
+=========================== */
+
+.paper{
+
+    position:relative;
+
+}
+
+.paper::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:18px;
+
+    border:2px solid rgba(197,155,62,.45);
+
+    border-radius:10px;
+
+    pointer-events:none;
+
+}
+
+/* ===========================
+   BUTTON EFFECT
+=========================== */
+
+button{
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    letter-spacing:2px;
+
+    box-shadow:
+
+    0 10px 25px rgba(183,140,34,.45);
+
+}
+
+/* ===========================
+   INPUT ANIMATION
+=========================== */
+
+.signature input{
+
+    transition:.3s;
+
+}
+
+.signature input:hover{
+
+    transform:scale(1.01);
+
+}
+
+.signature input:focus{
+
+    box-shadow:
+
+    0 0 15px rgba(201,164,77,.45);
+
+}
+
+/* ===========================
+   ARTICLE CARDS
+=========================== */
+
+section{
+
+    margin-top:35px;
+
+    padding:25px;
+
+    border-left:4px solid #c8a348;
+
+    background:#fffdf8;
+
+    border-radius:12px;
+
+    transition:.35s;
+
+}
+
+section:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+    0 12px 28px rgba(0,0,0,.08);
+
+}/* SUCCESS SCREEN */
+
+#successScreen{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    background:#081322;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999999;
+
+}
+
+.successBox{
+
+    text-align:center;
+
+    animation:pop .8s ease;
+
+}
+
+.successBox h1{
+
+    font-size:70px;
+
+}
+
+.successBox h2{
+
+    color:white;
+
+    font-size:42px;
+
+    margin:20px 0;
+
+}
+
+.successBox p{
+
+    color:#d4b15a;
+
+    font-size:22px;
+
+}
+
+@keyframes pop{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
